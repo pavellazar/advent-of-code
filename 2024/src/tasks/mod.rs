@@ -11,3 +11,4 @@ pub mod resonant_collinearity;
 pub mod disk_fragmenter;
 pub mod hoof_it;
 pub mod plutonian_pebbles;
+pub mod garden_groups;
